@@ -121,7 +121,7 @@ This tool evaluates password *structure*, not account security as a whole. Alway
 
 **Alaen Joshva S.**
 B.Sc. Computer Science · Offensive Security & VAPT
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/alaen-joshva-2a0908337/) · [GitHub](https://github.com/alaen-aaron)
 
 ```
 $ echo "built while chasing CPTS, one module at a time"
